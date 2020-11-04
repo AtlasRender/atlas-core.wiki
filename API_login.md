@@ -19,6 +19,7 @@ You can get authorization token using this route.
     "username": "string",
     "password": "string"
 }
+```
 ### Response payload
 ```json
 //TODO finish
