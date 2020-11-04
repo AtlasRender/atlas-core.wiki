@@ -23,4 +23,3 @@ You can get authorization token using this route.
 ```json
 //TODO finish
 ```
-```
