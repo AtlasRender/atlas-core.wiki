@@ -1,0 +1,10 @@
+# API Routes
+- [___/login___]()
+- [___/users___]()
+  - [___/users/:user_id___]()
+  - [___/users/:user_id/organizations___]()
+- [___/organizations___]()
+  - [___/organizations/:organization_id___]()
+    - [___/organizations/:organization_id/users___]()
+    - [___/organizations/:organization_id/availableUsers___]()
+    - [___/organizations/:organization_id/users/:user_id___]()
