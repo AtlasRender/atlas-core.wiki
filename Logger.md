@@ -9,7 +9,7 @@ By default all messages will be stored into database for cluster debug. But if i
 Each message has ___verbosity___ parameter which describes the importance of the message. Log viewer can switch verbosity level. If log viewer select verbosity level that higher than message verbosity level - message will be shown.
 
 ## Options
-* ___verbosity?: number___  
+* ___verbosity?: 1 | 2 | 3 | 4___  
   Verbosity level of the message. Used to filter log messages.
 * ___disableDB?: boolean___ _= false_  
   If true, database sync is disabled. Message will not be stored in database.  
