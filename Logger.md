@@ -22,5 +22,33 @@ Logger.info({verbosity: 1})("Hello", "Darkness", "My", "Old", "Friend");
 Logger.info({verbosity: 1, disableDB: true})("Database saving is disabled");
 ```
 
+### Logger.warn
+#### Specification
+```typescript
+Logger.warn(options?: Logger.Options)(...payload: any[]);
+```
+#### Description
+Prints warning message to ___stdout___ and saves it to database.
+#### Example
+```typescript
+Logger.warn({verbosity: 1})("This is a warning!");
+
+Logger.warn({verbosity: 1, disableDB: true})("Database saving is disabled");
+```
+
+### Logger.error
+#### Specification
+```typescript
+Logger.error(options?: Logger.Options)(...payload: any[]);
+```
+#### Description
+Prints error message to ___stdout___ and saves it to database.
+#### Example
+```typescript
+Logger.error({verbosity: 1})("Error", new TypeError("Incorrect type!"));
+
+Logger.error({verbosity: 1, disableDB: true})("Database saving is disabled");
+```
+
 
 
