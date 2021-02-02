@@ -4,7 +4,7 @@
 ## Overview
 Logger system designed for application feedback. You can use it for logging info about app runtime problems or debug info. It automatically saves log messages into database.
 ## Database stored messages
-By default all messages will be stored into database for cluster debug. But if it is not necessary to store log message you can turn off database sync for selected message.
+By default all messages will be stored into database for cluster debug. But if it is not necessary to store log message you can turn off database sync for selected messages.
 ## Message verbosity
 Each message has ___verbosity___ parameter which describes the importance of the message. Log viewer can switch verbosity level. If log viewer select verbosity level that higher than message verbosity level - message will be shown.
 
