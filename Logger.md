@@ -1,4 +1,5 @@
 # Logger
+> /core/Logger
 ### Logging system.
 ## Overview
 Logger system designed for application feedback. You can use it for logging info about app runtime problems or debug info. It automatically saves log messages into database.
